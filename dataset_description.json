@@ -1,0 +1,25 @@
+{
+  "Name": "NeuXus artifact reduction validation data",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Gustavo Caetano"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.22561555.v2",
+      "URL": "https://doi.org/10.6084/m9.figshare.22561555.v2"
+    }
+  ],
+  "HowToAcknowledge": "Please cite: Caetano, G. NeuXus artifact reduction validation data (version 2). figshare. https://doi.org/10.6084/m9.figshare.22561555.v2 (CC BY 4.0).",
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/",
+      "Description": "Conversion of the upstream BrainVision files (file.vhdr/.vmrk/.eeg) to BIDS; signals copied unchanged."
+    }
+  ],
+  "Version": "1.0.0"
+}

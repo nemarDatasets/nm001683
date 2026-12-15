@@ -1,0 +1,15 @@
+# NeuXus artifact reduction validation data
+
+Raw (unprocessed) BrainVision EEG recorded simultaneously with fMRI during a motor imagery task, converted to BIDS. One recording, one subject (sub-01), 363.1 s (0.101 h), 32 channels (31 EEG + 1 ECG), sampled at 5000 Hz. No gradient or other artifact correction has been applied, because the upstream author deposited the data to validate artifact reduction software.
+
+## Source
+Caetano, G. "NeuXus artifact reduction validation data", figshare, version 2, https://doi.org/10.6084/m9.figshare.22561555.v2 (published 2023-04-05). Licence: CC BY 4.0, as stated on the record's DOI metadata. The upstream record states the data were uploaded to validate the EEG artifact reduction tool at https://github.com/LaSEEB/NeuXus/tree/master/examples/mri-artifact-correction.
+
+## Acquisition (from the upstream description and the BrainVision header)
+EEG acquired with an MR-compatible Brain Products system (32-channel BrainCap-MR) and BrainVision Recorder, 5000 Hz, 0.5 uV resolution, 10 s low cutoff (hardware, as listed in the header), 250 Hz high cutoff, no notch, software filters disabled. fMRI was acquired at the same time in a 3T scanner while the subject performed a motor imagery task. The task label `motorimagery` comes from the upstream description. Channel 32 is ECG. The reference electrode is listed in the header only as "Ref"; its location is not documented, so EEGReference is n/a.
+
+## Conversion scope
+All upstream files were converted: file.vhdr, file.vmrk, file.eeg (3 of 3). Events (`events.tsv`) are the 287 BrainVision markers of the recording: 182 `SyncStatus/Sync On` (amplifier synchronisation) and 105 `Stimulus/S  N` markers (S 1 to S 12, as named by the recorder; the double space is in the source). The upstream record does not document what the stimulus codes mean, so they are kept as raw codes with no condition labels. The initial BrainVision `New Segment` marker is not an event; its date is kept as `acq_time` in the scans file. Participant age, sex and handedness are not documented upstream (n/a). The power line frequency is not documented upstream (n/a).
+
+## Ethics
+Ethics approval details (committee, IRB or approval number): none located in the upstream record or the deposited files, so `EthicsApprovals` is left empty rather than composed.
