@@ -1,9 +1,38 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "NeuXus artifact reduction validation data",
+  "description": "Raw simultaneous EEG-fMRI recording from a single subject performing a motor imagery task, converted to BIDS from BrainVision format. The 363-second recording contains 31 EEG channels and one ECG channel sampled at 5000 Hz, with no gradient or other artifact correction applied. It was originally deposited to validate the NeuXus EEG artifact reduction software.",
+  "methods_description": "EEG was acquired with an MR-compatible Brain Products system (32-channel BrainCap-MR) and BrainVision Recorder at 5000 Hz while fMRI was acquired simultaneously in a 3T scanner during a motor imagery task. Channel 32 recorded ECG. Events are the BrainVision markers (sync status and stimulus codes S 1 to S 12), kept as raw codes.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Gustavo Caetano": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "simultaneous EEG-fMRI"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "MRI artifact correction"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Magnetic Resonance Imaging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.22561555.v2",
@@ -21,14 +50,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "NeuXus artifact reduction validation data",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "222 MB (2 files)"
   ],
@@ -39,31 +65,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Raw BrainVision EEG recorded simultaneously with fMRI during a motor imagery task, converted to BIDS. It contains a single 363-second recording from one subject with 31 EEG channels and 1 ECG channel sampled at 5000 Hz. The data were originally deposited to validate the NeuXus EEG artifact reduction software, and no gradient or other artifact correction has been applied.",
-  "methods_description": "EEG was acquired with an MR-compatible Brain Products system (32-channel BrainCap-MR) and BrainVision Recorder at 5000 Hz, with software filters disabled. fMRI was acquired simultaneously in a 3T scanner while the subject performed a motor imagery task. Events are the 287 BrainVision markers, comprising amplifier synchronisation markers and stimulus markers.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "simultaneous EEG-fMRI"
-    },
-    {
-      "term": "motor imagery"
-    },
-    {
-      "term": "MRI artifact correction"
-    },
-    {
-      "term": "Electrocardiography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "6a36228af767e52321a66021695d1edb0fa8f853fda61eefde5640cf95abda67"
+  "source_hash": "c47f61206339725518889ce9569167aba9f27e9ca6c726c98b4358b56825b3e4"
 }
