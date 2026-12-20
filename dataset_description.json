@@ -6,13 +6,21 @@
   "Authors": [
     "Gustavo Caetano"
   ],
+  "EthicsApprovals": [
+    "The human EEG-fMRI validation study was approved by the Hospital da Luz Ethics Committee (Comissao de Etica do Hospital da Luz, Lisbon, Portugal) in accordance with the Declaration of Helsinki, and written informed consent was obtained from all participants (Caetano et al., NeuroImage 2023, doi:10.1016/j.neuroimage.2023.120353)."
+  ],
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.22561555.v2",
-      "URL": "https://doi.org/10.6084/m9.figshare.22561555.v2"
+      "URL": "https://doi.org/10.6084/m9.figshare.22561555.v2",
+      "Version": "2"
     }
   ],
-  "HowToAcknowledge": "Please cite: Caetano, G. NeuXus artifact reduction validation data (version 2). figshare. https://doi.org/10.6084/m9.figshare.22561555.v2 (CC BY 4.0).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.6084/m9.figshare.22561555.v2",
+    "https://doi.org/10.1016/j.neuroimage.2023.120353"
+  ],
+  "HowToAcknowledge": "Please cite: Caetano, G. (2023), NeuXus artifact reduction validation data, figshare, doi:10.6084/m9.figshare.22561555.v2; and Caetano et al. (2023), NeuroImage, doi:10.1016/j.neuroimage.2023.120353.",
   "GeneratedBy": [
     {
       "Name": "MNE-BIDS",
@@ -21,5 +29,5 @@
       "Description": "Conversion of the upstream BrainVision files (file.vhdr/.vmrk/.eeg) to BIDS; signals copied unchanged."
     }
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
