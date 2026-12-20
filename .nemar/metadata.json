@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NeuXus artifact reduction validation data",
-  "description": "Raw simultaneous EEG-fMRI recording from a single subject performing a motor imagery task, converted to BIDS from BrainVision format. The 363-second recording contains 31 EEG channels and one ECG channel sampled at 5000 Hz, with no gradient or other artifact correction applied. It was originally deposited to validate the NeuXus EEG artifact reduction software.",
-  "methods_description": "EEG was acquired with an MR-compatible Brain Products system (32-channel BrainCap-MR) and BrainVision Recorder at 5000 Hz while fMRI was acquired simultaneously in a 3T scanner during a motor imagery task. Channel 32 recorded ECG. Events are the BrainVision markers (sync status and stimulus codes S 1 to S 12), kept as raw codes.",
+  "description": "Raw BrainVision EEG recorded simultaneously with fMRI during a motor imagery task, converted to BIDS from the NeuXus artifact reduction validation deposit. It contains one subject with a 32-channel recording (31 EEG and 1 ECG) sampled at 5000 Hz for about 363 seconds. No gradient or other artifact correction has been applied, so the data can be used to validate EEG-fMRI artifact reduction software.",
+  "methods_description": "EEG was acquired with an MR-compatible Brain Products system (32-channel BrainCap-MR) and BrainVision Recorder at 5000 Hz, with 0.5 uV resolution and a 250 Hz high cutoff. fMRI was acquired simultaneously in a 3T scanner while the participant performed a motor imagery task. Events are the raw BrainVision synchronisation and stimulus markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,20 +17,23 @@
       "term": "simultaneous EEG-fMRI"
     },
     {
+      "term": "artifact reduction"
+    },
+    {
       "term": "motor imagery"
     },
     {
-      "term": "MRI artifact correction"
+      "term": "BrainVision"
+    },
+    {
+      "term": "fMRI"
+    },
+    {
+      "term": "ECG"
     },
     {
       "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Magnetic Resonance Imaging",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
+      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -48,6 +51,11 @@
       "identifier": "https://nemar.org/dataset/nm001683",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.neuroimage.2023.120353",
+      "identifier_type": "DOI",
+      "relation_type": "References"
     }
   ],
   "resource_type_general": "Dataset",
@@ -56,7 +64,7 @@
     "eeg"
   ],
   "sizes": [
-    "222 MB (2 files)"
+    "332 MB (3 files)"
   ],
   "formats": [
     ".eeg",
@@ -65,5 +73,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "c47f61206339725518889ce9569167aba9f27e9ca6c726c98b4358b56825b3e4"
+  "source_hash": "b72791f2583f1b154b8c7e14d7c34e17055e82b95951fb5381d148075919aadf"
 }
