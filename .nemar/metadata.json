@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NeuXus artifact reduction validation data",
-  "description": "Raw BrainVision EEG recorded simultaneously with fMRI during a motor imagery task, converted to BIDS from the NeuXus artifact reduction validation deposit. It contains one subject with a 32-channel recording (31 EEG and 1 ECG) sampled at 5000 Hz for about 363 seconds. No gradient or other artifact correction has been applied, so the data can be used to validate EEG-fMRI artifact reduction software.",
-  "methods_description": "EEG was acquired with an MR-compatible Brain Products system (32-channel BrainCap-MR) and BrainVision Recorder at 5000 Hz, with 0.5 uV resolution and a 250 Hz high cutoff. fMRI was acquired simultaneously in a 3T scanner while the participant performed a motor imagery task. Events are the raw BrainVision synchronisation and stimulus markers.",
+  "description": "Raw BrainVision EEG recorded simultaneously with fMRI in a single subject performing a motor imagery task, deposited to validate the NeuXus artifact reduction software. The recording has 32 channels (31 EEG and 1 ECG) sampled at 5000 Hz over about 363 seconds. No gradient or other artifact correction was applied. The data are converted to BIDS with signals unchanged from the upstream figshare deposit.",
+  "methods_description": "EEG was acquired with an MR-compatible Brain Products system (32-channel BrainCap-MR) and BrainVision Recorder at 5000 Hz, with hardware filters and software filters disabled. fMRI was acquired simultaneously in a 3T scanner while the subject performed a motor imagery task. Channel 32 is ECG. Events are the raw BrainVision synchronisation and stimulus markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,17 +23,14 @@
       "term": "motor imagery"
     },
     {
-      "term": "BrainVision"
-    },
-    {
-      "term": "fMRI"
-    },
-    {
-      "term": "ECG"
-    },
-    {
       "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Magnetic Resonance Imaging",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008279"
     }
   ],
   "related_identifiers": [
@@ -69,9 +66,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "b72791f2583f1b154b8c7e14d7c34e17055e82b95951fb5381d148075919aadf"
+  "source_hash": "4538366c6f7e78670d7c512ed121306a1e54470d1b77f6e451b9bb7fba508908"
 }
