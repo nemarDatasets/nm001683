@@ -29,5 +29,6 @@
       "Description": "Conversion of the upstream BrainVision files (file.vhdr/.vmrk/.eeg) to BIDS; signals copied unchanged."
     }
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.1",
+  "DatasetDOI": "10.82901/nemar.nm001683"
 }
